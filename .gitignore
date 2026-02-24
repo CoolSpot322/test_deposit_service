@@ -1,0 +1,3 @@
+docker/postgres/data
+src/test-project/vendor
+.composer
